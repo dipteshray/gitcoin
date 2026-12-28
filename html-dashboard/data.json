@@ -1,24 +1,29 @@
 {
-  "lastUpdated": "2026-12-27T00:00:15.518Z",
+  "lastUpdated": "2026-12-28T00:00:15.528Z",
   "stats": {
     "users": {
-      "count": 165795587,
-      "change": -3.7
+      "count": 173890809,
+      "change": 6.4
     },
     "revenue": {
-      "amount": 24706876,
-      "change": 0.7
+      "amount": 25162402,
+      "change": 0.9
     },
     "projects": {
       "count": 459,
-      "change": 1.8
+      "change": -4
     },
     "tasks": {
-      "count": 7272,
-      "change": -3.2
+      "count": 7311,
+      "change": -1.1
     }
   },
   "activities": [
+    {
+      "type": "alert",
+      "title": "New user registered",
+      "timestamp": "2026-12-28T00:00:15.528Z"
+    },
     {
       "type": "task",
       "title": "System alert",
@@ -38,48 +43,39 @@
       "type": "message",
       "title": "Payment received",
       "timestamp": "2026-12-24T00:00:53.038Z"
-    },
-    {
-      "type": "alert",
-      "title": "System alert",
-      "timestamp": "2026-12-23T00:00:53.363Z"
     }
   ],
   "weeklyActivity": [
     {
       "day": "Mon",
-      "value": 14
+      "value": 10
     },
     {
       "day": "Tue",
-      "value": 56
+      "value": 47
     },
     {
       "day": "Wed",
-      "value": 10
+      "value": 11
     },
     {
       "day": "Thu",
-      "value": 69
+      "value": 67
     },
     {
       "day": "Fri",
-      "value": 44
+      "value": 37
     },
     {
       "day": "Sat",
-      "value": 10
+      "value": 12
     },
     {
       "day": "Sun",
-      "value": 16
+      "value": 22
     }
   ],
   "performanceMetrics": [
-    {
-      "date": "2024-08-28",
-      "value": 47
-    },
     {
       "date": "2024-08-29",
       "value": 18
@@ -103,6 +99,10 @@
     {
       "date": "2024-09-03",
       "value": 42
+    },
+    {
+      "date": "2024-09-04",
+      "value": 20
     }
   ]
 }
